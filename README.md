@@ -9,7 +9,7 @@ Personal CV website built using HTML and CSS. This website showcases my academic
 - Responsive Design
 
 ## Live Website
-https://your-vercel-link.vercel.app
+https://my-cv-eight-wheat.vercel.app
 
 ## Student Information
 Name: Alizeh Awan  
